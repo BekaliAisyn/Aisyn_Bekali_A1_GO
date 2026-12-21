@@ -2,7 +2,7 @@
 
 | Student | Group | Repository |
 | --- | --- | --- |
-| Bekali Aisyn| SE-2517 |  |
+| Bekali Aisyn| SE-2517 | https://github.com/BekaliAisyn/Aisyn_Bekali_A1_GO |
 
 ## Run the demonstration
 
